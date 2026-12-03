@@ -1,0 +1,251 @@
+{
+  "title": "Kóreskir stökkir kjúklingabitar",
+  "subtitle": "dakgangjeong í loftsteikingarpotti með sætri chilisósu",
+  "description": "Kjúklingabitar hjúpaðir maíssterkju og eldaðir stökkir í loftsteikingarpotti, svo veltir upp úr klístraðri, sætri og sterkri sósu úr gochujang, hunangi og hvítlauk. Bornir fram með sesamfræjum og vorlauk.",
+  "categories": [
+    "kjuklingur"
+  ],
+  "tags": [
+    "veislumatur"
+  ],
+  "servings": 4,
+  "time": {
+    "prep": 25,
+    "cook": 30
+  },
+  "ingredients": [
+    {
+      "id": "bringur",
+      "amount": 800,
+      "unit": "g",
+      "item": "kjúklingabringur",
+      "group": "Kjúklingur og marinering"
+    },
+    {
+      "id": "egg",
+      "amount": 1,
+      "unit": "stk",
+      "item": "egg",
+      "group": "Kjúklingur og marinering"
+    },
+    {
+      "id": "soja_marinering",
+      "amount": 3,
+      "unit": "msk",
+      "item": "sojasósa",
+      "group": "Kjúklingur og marinering"
+    },
+    {
+      "id": "hvitlauksduft",
+      "amount": 1,
+      "unit": "msk",
+      "item": "hvítlauksduft",
+      "group": "Kjúklingur og marinering"
+    },
+    {
+      "id": "pipar",
+      "amount": 1,
+      "unit": "tsk",
+      "item": "hvítur pipar",
+      "group": "Kjúklingur og marinering",
+      "scalable": false
+    },
+    {
+      "id": "salt",
+      "amount": 0.5,
+      "unit": "tsk",
+      "item": "salt",
+      "group": "Kjúklingur og marinering",
+      "scalable": false
+    },
+    {
+      "id": "maissterkja",
+      "amount": 2.5,
+      "unit": "dl",
+      "item": "maíssterkja",
+      "note": "t.d. Maizena",
+      "group": "Stökkur hjúpur"
+    },
+    {
+      "id": "hveiti",
+      "amount": 2,
+      "unit": "msk",
+      "item": "hveiti",
+      "group": "Stökkur hjúpur"
+    },
+    {
+      "id": "lyftiduft",
+      "amount": 1,
+      "unit": "msk",
+      "item": "lyftiduft",
+      "group": "Stökkur hjúpur",
+      "scalable": false
+    },
+    {
+      "id": "olia",
+      "amount": 2,
+      "unit": "msk",
+      "item": "matarolía",
+      "note": "í spreybrúsa eða til að pensla",
+      "group": "Stökkur hjúpur",
+      "scalable": false
+    },
+    {
+      "id": "gochujang",
+      "amount": 3,
+      "unit": "msk",
+      "item": "gochujang",
+      "note": "kóreskt chilimauk",
+      "group": "Sósa"
+    },
+    {
+      "id": "hunang",
+      "amount": 3,
+      "unit": "msk",
+      "item": "hunang",
+      "group": "Sósa"
+    },
+    {
+      "id": "tomatsosa",
+      "amount": 4,
+      "unit": "msk",
+      "item": "tómatsósa",
+      "group": "Sósa"
+    },
+    {
+      "id": "hvitlaukur",
+      "amount": 3,
+      "unit": "rif",
+      "item": "hvítlaukur",
+      "note": "smátt saxaður",
+      "group": "Sósa"
+    },
+    {
+      "id": "edik",
+      "amount": 3,
+      "unit": "msk",
+      "item": "hrísgrjónaedik",
+      "group": "Sósa"
+    },
+    {
+      "id": "soja_sosa",
+      "amount": 2,
+      "unit": "msk",
+      "item": "sojasósa",
+      "group": "Sósa"
+    },
+    {
+      "id": "mirin",
+      "amount": 2,
+      "unit": "msk",
+      "item": "mirin",
+      "note": "sætt hrísgrjónavín",
+      "group": "Sósa"
+    },
+    {
+      "id": "sesamolia",
+      "amount": 1,
+      "unit": "msk",
+      "item": "ristuð sesamolía",
+      "group": "Sósa"
+    },
+    {
+      "id": "smjor",
+      "amount": 1,
+      "unit": "msk",
+      "item": "smjör",
+      "note": "kalt",
+      "group": "Sósa"
+    },
+    {
+      "id": "vorlaukur",
+      "amount": 2,
+      "unit": "stk",
+      "item": "vorlaukur",
+      "note": "smátt skorinn",
+      "group": "Skraut"
+    },
+    {
+      "id": "sesamfrae",
+      "amount": 1,
+      "unit": "msk",
+      "item": "sesamfræ",
+      "group": "Skraut"
+    }
+  ],
+  "steps": [
+    {
+      "text": "Skerið {{bringur}} í 2–3 cm bita.",
+      "refs": [
+        "bringur"
+      ]
+    },
+    {
+      "text": "Blandið kjúklingnum saman við {{egg}}, {{soja_marinering}}, {{hvitlauksduft}}, {{pipar}} og {{salt}} í skál. Látið standa í að minnsta kosti 10 mínútur, eða allt að sólarhring í kæli.",
+      "refs": [
+        "egg",
+        "soja_marinering",
+        "hvitlauksduft",
+        "pipar",
+        "salt"
+      ]
+    },
+    {
+      "text": "Hitið loftsteikingarpottinn í 190°C.",
+      "refs": []
+    },
+    {
+      "text": "Blandið {{maissterkja}}, {{hveiti}} og {{lyftiduft}} saman í stórri skál. Lyftið bitunum upp úr marineringunni, látið renna af þeim og veltið þeim upp úr blöndunni. Hristið umframduftið af.",
+      "refs": [
+        "maissterkja",
+        "hveiti",
+        "lyftiduft"
+      ]
+    },
+    {
+      "text": "Raðið bitunum í körfuna í einu lagi með smá bili á milli og spreyið þá með {{olia}}. Ekki troða í körfuna, þá gufusjóðast bitarnir í stað þess að verða stökkir; eldið í tveimur eða þremur skömmtum ef með þarf.",
+      "refs": [
+        "olia"
+      ]
+    },
+    {
+      "text": "Eldið í 18–20 mínútur og snúið bitunum þegar tíminn er hálfnaður. Spreyið aftur á þurra bletti sem eftir eru af duftinu. Bitarnir eru tilbúnir þegar þeir eru gullnir og eldaðir í gegn.",
+      "refs": []
+    },
+    {
+      "text": "Á meðan síðasti skammturinn er í pottinum: setjið {{gochujang}}, {{hunang}}, {{tomatsosa}}, {{hvitlaukur}}, {{edik}}, {{soja_sosa}}, {{mirin}} og {{sesamolia}} á stóra pönnu. Látið malla við meðalhita í 3–4 mínútur, þar til sósan þykknar og glansar.",
+      "refs": [
+        "gochujang",
+        "hunang",
+        "tomatsosa",
+        "hvitlaukur",
+        "edik",
+        "soja_sosa",
+        "mirin",
+        "sesamolia"
+      ]
+    },
+    {
+      "text": "Takið pönnuna af hitanum og hrærið {{smjor}} saman við svo sósan verði gljáandi.",
+      "refs": [
+        "smjor"
+      ]
+    },
+    {
+      "text": "Veltið bitunum upp úr sósunni rétt áður en borið er fram, því hjúpurinn linast þegar þeir standa í henni. Stráið {{sesamfrae}} og {{vorlaukur}} yfir.",
+      "refs": [
+        "sesamfrae",
+        "vorlaukur"
+      ]
+    }
+  ],
+  "notes": {
+    "improvements": "Endurbætur frá upprunalegu uppskriftinni: tillagan var íslensk þýðing ChatGPT á uppskrift Eat with Carmen, og vefur hennar hleypti okkur ekki inn til að bera saman, svo þessi útgáfa byggir á þýðingunni. Maíssterkjan er 2,5 dl í stað 2,4 (1 bolli). Þar stóð að rétturinn tæki um 30 mínútur, en með marineringu og eldun í skömmtum er hann nær klukkustund, og tímarnir eru leiðréttir. Því er bætt við að elda í einu lagi og í skömmtum, og að velta bitunum ekki upp úr sósunni fyrr en rétt áður en þeir fara á borðið, svo þeir haldist stökkir.",
+    "storage": "Best nýeldað. Afganga má geyma í 2 daga í kæli og hita í loftsteikingarpotti við 180°C í 4–5 mínútur; hjúpurinn verður aldrei jafnstökkur aftur. Sósan ein og sér geymist í viku í kæli.",
+    "variants": "Úrbeinuð kjúklingalæri gefa safaríkari bita og eru hefðbundnari í dakgangjeong. Í ofni: raðið bitunum á grind eða bökunarpappír og bakið við 220°C í um 20 mínútur, og snúið þeim í miðjunni. Fyrir mildari sósu má nota 1–2 msk af gochujang, sem fæst í asískum verslunum og stærri matvöruverslunum. Í stað mirin má nota 1 msk af sykri. Gott með jasmínhrísgrjónum, agúrkusalati og edamame-baunum."
+  },
+  "source": {
+    "url": "https://www.eatwithcarmen.com/korean-popcorn-chicken-dakgangjeong/",
+    "site": "eatwithcarmen.com"
+  }
+}
