@@ -1,0 +1,36 @@
+{
+  "title": "Risarækjur í hvítlauk, chili og hvítvíni",
+  "subtitle": "ofnbakaðar í hvítlaukssmjöri",
+  "description": "Safaríkar risarækjur bakaðar í hvítlaukssmjöri með chili og hvítvíni. Góður forréttur fyrir fjóra eða léttur aðalréttur fyrir tvo til þrjá. Berið fram með stökku súrdeigsbrauði til að dýfa í sósuna.",
+  "categories": ["fiskur"],
+  "tags": ["fljotlegt", "veislumatur"],
+  "servings": 4,
+  "time": { "prep": 10, "cook": 23 },
+  "ingredients": [
+    { "id": "raekjur", "amount": 600, "unit": "g", "item": "hráar risarækjur", "note": "afhýddar og hreinsaðar" },
+    { "id": "hvitlaukur", "amount": 8, "unit": "rif", "item": "hvítlaukur", "note": "saxaður smátt" },
+    { "id": "chili", "amount": 1, "unit": "stk", "item": "rauður chilipipar", "note": "saxaður, fræhreinsið ef óskað er eftir mildara bragði" },
+    { "id": "smjor", "amount": 100, "unit": "g", "item": "smjör" },
+    { "id": "olia", "amount": 0.5, "unit": "dl", "item": "ólífuolía" },
+    { "id": "hvitvin", "amount": 0.5, "unit": "dl", "item": "þurrt hvítvín", "note": "má vera óáfengt" },
+    { "id": "steinselja", "amount": 2, "unit": "msk", "item": "fersk steinselja", "note": "söxuð" },
+    { "id": "sitrona", "amount": 0.5, "unit": "stk", "item": "sítróna", "note": "safinn" },
+    { "id": "salt", "amount": 1, "unit": "klípa", "item": "salt", "note": "eftir smekk", "scalable": false },
+    { "id": "pipar", "amount": 1, "unit": "klípa", "item": "svartur pipar", "note": "eftir smekk", "scalable": false }
+  ],
+  "steps": [
+    { "text": "Hitið ofninn í 200 °C. Þíðið {{raekjur}} í kæli fyrir eldun og þerrið vel með eldhúspappír. Raðið í eitt lag í eldfast mót.", "refs": ["raekjur"] },
+    { "text": "Bræðið {{smjor}} með {{olia}} í litlum potti. Bætið {{hvitlaukur}} og {{chili}} út í og látið malla við lágan hita í 7–10 mínútur án þess að hvítlaukurinn brúnist.", "refs": ["smjor", "olia", "hvitlaukur", "chili"] },
+    { "text": "Bætið {{hvitvin}} út í og látið malla í 2–3 mínútur.", "refs": ["hvitvin"] },
+    { "text": "Hellið hvítlaukssmjörinu yfir rækjurnar og bakið við 200 °C í 7–10 mínútur, eftir stærð. Byrjið að athuga þær eftir 6–7 mínútur. Rækjurnar eiga að vera ógegnsæjar og stinnar í gegn.", "refs": [] },
+    { "text": "Stráið {{steinselja}} yfir, kreistið safann úr {{sitrona}} saman við og smakkið til með {{salt}} og {{pipar}}. Berið fram strax með góðu súrdeigsbrauði.", "refs": ["steinselja", "sitrona", "salt", "pipar"] }
+  ],
+  "notes": {
+    "improvements": "Endurbætur frá upprunalegu uppskriftinni: olíumagnið minnkað, þurru hvítvíni bætt við og byrjað að athuga rækjurnar fyrr svo þær ofeldist ekki.",
+    "variants": "Óáfengt hvítvín virkar vel; ef það er sætt má bæta örlitlum sítrónusafa við. Rækjurnar eru bestar nýeldaðar. Myndin af réttinum er gervigreindargerð."
+  },
+  "source": {
+    "url": "https://share.google/U0UVWHiMrtr1cKm63",
+    "site": "Matur – aðlöguð uppskrift"
+  }
+}
